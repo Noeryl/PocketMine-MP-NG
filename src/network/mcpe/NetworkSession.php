@@ -1485,7 +1485,8 @@ class NetworkSession{
 			$this->sendDataPacket(ActorEventPacket::create(
 				$this->player->getId(),
 				ActorEvent::CHARGED_ITEM,
-				0
+				0,
+				null
 			));
 		}
 	}
